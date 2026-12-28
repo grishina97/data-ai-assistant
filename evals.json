@@ -1,0 +1,17 @@
+[
+  {"question": "How are weekend orders converted to EUR?", "must_include": ["last published"]},
+  {"question": "Which tests are on fct_orders?", "must_include": ["unique", "not_null"]},
+  {"question": "Which model fills missing exchange rates?", "must_include": ["int_rates_filled"]},
+  {"question": "What tool is used for ingestion into bronze?", "must_include": ["lakeflow"]},
+  {"question": "Which API provides the exchange rates?", "must_include": ["frankfurter"]},
+  {"question": "Which currencies are accepted in orders?", "must_include": ["czk", "gbp", "pln", "usd"]},
+  {"question": "What does one row in fct_orders represent?", "must_include": ["valid order"]},
+  {"question": "At what time does the daily job run?", "must_include": ["17:00"]},
+  {"question": "What are the tasks of the shop_daily job?", "must_include": ["generate_orders", "run_dbt"]},
+  {"question": "How are staging models materialized?", "must_include": ["view"]},
+  {"question": "Which column is used for source freshness?", "must_include": ["ingested_at"]},
+  {"question": "What is the name of the singular dbt test?", "must_include": ["assert_no_future_orders"]},
+  {"question": "Where are the Databricks secrets stored?", "must_include": ["github"]},
+  {"question": "Who is the CEO of the shop?", "must_include": ["know"]},
+  {"question": "What is the capital of France?", "must_include": ["know"]}
+]
