@@ -9,11 +9,12 @@ collection = chromadb.PersistentClient(path="chroma_db").get_collection("shop_do
 SYSTEM_PROMPT = (                                               # rules for the model, in one place
     "Answer only from the provided context. "
     "If the answer is not in the context, say you don't know. "
+    "Use the exact names from the context: tools, APIs, models, tests. "   # be specific, no generic answers
     "Mention the source file."
 )
 
 
-def ask(question, n_results=4):
+def ask(question, n_results=8):                 # search 8 chunks: the Frankfurter chunk was 7th
     """Find relevant chunks for the question and return the model's answer and source files."""
     # 1. Search: find the chunks most similar to the question
     found = collection.query(query_texts=[question], n_results=n_results)
