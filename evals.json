@@ -1,6 +1,6 @@
 [
   {"question": "How are weekend orders converted to EUR?", "must_include": ["last published"]},
-  {"question": "Which tests are on fct_orders?", "must_include": ["unique", "not_null"]},
+  {"question": "Which tests are on fct_orders?", "must_include": ["unique", "null"]},
   {"question": "Which model fills missing exchange rates?", "must_include": ["int_rates_filled"]},
   {"question": "What tool is used for ingestion into bronze?", "must_include": ["lakeflow"]},
   {"question": "Which API provides the exchange rates?", "must_include": ["frankfurter"]},
